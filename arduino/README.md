@@ -1,6 +1,6 @@
 # Arduino Sketches
 
-## /ESP32_Car
+## /ESP32_
 For the car on-board ESP32 micro-controller.
 
 Communicates with the PC using a udp connection, and with the remote controller using radio signals.
